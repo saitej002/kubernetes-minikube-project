@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nginx-config
+  namespace: webapp
+data:
+  APP_ENV: "development"
+  APP_NAME: "KubeGuard-MiniKube"
